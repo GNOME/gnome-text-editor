@@ -225,11 +225,14 @@ editor_save_changes_dialog_response (AdwAlertDialog *dialog,
     }
   else
     {
+      g_autoptr(AdwAlertDialog) hold = g_object_ref (dialog);
       GTask *task = g_object_get_data (G_OBJECT (dialog), "TASK");
+
       g_task_return_new_error (task,
                                G_IO_ERROR,
                                G_IO_ERROR_CANCELLED,
                                "The user cancelled the request");
+      g_array_set_size (requests, 0);
     }
 }
 
