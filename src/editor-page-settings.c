@@ -284,6 +284,7 @@ editor_page_settings_finalize (GObject *object)
   g_clear_pointer (&self->providers, g_ptr_array_unref);
   g_clear_pointer (&self->custom_font, g_free);
   g_clear_pointer (&self->style_scheme, g_free);
+  g_clear_pointer (&self->style_variant, g_free);
 
   G_OBJECT_CLASS (editor_page_settings_parent_class)->finalize (object);
 }
