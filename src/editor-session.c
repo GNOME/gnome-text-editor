@@ -217,7 +217,7 @@ add_window_state (EditorSession   *self,
   for (guint i = 0; i < self->windows->len; i++)
     {
       EditorWindow *window = g_ptr_array_index (self->windows, i);
-      const GList *pages = _editor_window_get_pages (window);
+      GList *pages = _editor_window_get_pages (window);
       gboolean is_active = gtk_window_is_active (GTK_WINDOW (window));
       gint width, height;
 
@@ -296,6 +296,8 @@ add_window_state (EditorSession   *self,
       g_variant_builder_close (builder);
 
       g_variant_builder_close (builder);
+
+      g_list_free (pages);
     }
 
   g_variant_builder_close (builder);
