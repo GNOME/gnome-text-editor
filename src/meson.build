@@ -17,6 +17,7 @@ editor_sources = [
   'editor-joined-menu.c',
   'editor-language-dialog.c',
   'editor-language-row.c',
+  'editor-memory.c',
   'editor-menu-view.c',
   'editor-newline-model.c',
   'editor-open-view.c',

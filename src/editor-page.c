@@ -26,6 +26,7 @@
 
 #include <adwaita.h>
 
+#include "editor-memory-private.h"
 #include "editor-application-private.h"
 #include "editor-document-private.h"
 #include "editor-info-bar-private.h"
@@ -994,6 +995,8 @@ editor_page_finalize (GObject *object)
   g_clear_object (&self->settings_bindings);
 
   G_OBJECT_CLASS (editor_page_parent_class)->finalize (object);
+
+  _editor_memory_queue_trim ();
 }
 
 static void

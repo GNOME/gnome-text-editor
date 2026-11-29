@@ -24,6 +24,7 @@
 
 #include <glib/gi18n.h>
 
+#include "editor-memory-private.h"
 #include "editor-application.h"
 #include "editor-document.h"
 #include "editor-open-view.h"
@@ -1072,6 +1073,8 @@ editor_window_finalize (GObject *object)
   g_clear_pointer (&self->closed_items, g_array_unref);
 
   G_OBJECT_CLASS (editor_window_parent_class)->finalize (object);
+
+  _editor_memory_queue_trim ();
 }
 
 static void

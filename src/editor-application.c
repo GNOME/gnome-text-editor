@@ -25,6 +25,7 @@
 #include <glib/gi18n.h>
 #include <unistd.h>
 
+#include "editor-memory-private.h"
 #include "editor-application-private.h"
 #include "editor-recoloring-private.h"
 #include "editor-session-private.h"
@@ -336,6 +337,8 @@ editor_application_startup (GApplication *application)
 
   G_APPLICATION_CLASS (editor_application_parent_class)->startup (application);
 
+  _editor_memory_init ();
+
   gtk_source_init ();
 
   display = gdk_display_get_default ();
@@ -644,6 +647,8 @@ static void
 editor_application_shutdown (GApplication *application)
 {
   EditorApplication *self = (EditorApplication *)application;
+
+  _editor_memory_shutdown ();
 
   g_clear_object (&self->session);
   g_clear_object (&self->recoloring);
