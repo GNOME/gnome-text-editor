@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: gnome-text-editor main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/chergert/gnome-text-editor/"
 "issues\n"
-"POT-Creation-Date: 2026-01-19 08:46+0000\n"
-"PO-Revision-Date: 2026-01-22 11:14+0100\n"
+"POT-Creation-Date: 2026-12-02 18:20+0000\n"
+"PO-Revision-Date: 2026-12-02 21:08+0200\n"
 "Last-Translator: Antonio Marin <gnmer.6qxyg@slmail.me>\n"
 "Language-Team: Romanian <gnomero-list@lists.sourceforge.net>\n"
 "Language: ro\n"
@@ -19,7 +19,13 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2);\n"
-"X-Generator: Gtranslator 48.0\n"
+"X-Generator: Gtranslator 51.0\n"
+"X-DL-VCS-Web: https://gitlab.gnome.org/GNOME/gnome-text-editor/\n"
+"X-DL-Lang: ro\n"
+"X-DL-Module: gnome-text-editor\n"
+"X-DL-Branch: main\n"
+"X-DL-Domain: po\n"
+"X-DL-State: Translating\n"
 
 #: data/org.gnome.TextEditor.desktop.in.in:3
 msgid "write;notepad;"
@@ -28,7 +34,7 @@ msgstr "write;notepad;scrie;carnețel;notițe;text;"
 #: data/org.gnome.TextEditor.desktop.in.in:7
 #: data/org.gnome.TextEditor.desktop.in.in:8
 #: data/org.gnome.TextEditor.metainfo.xml.in.in:10
-#: src/editor-application-actions.c:200 src/editor-window.c:1288
+#: src/editor-application-actions.c:200 src/editor-window.c:1597
 msgid "Text Editor"
 msgstr "Text"
 
@@ -39,6 +45,11 @@ msgstr "Vizualizează și modifică fișiere care conțin text"
 #: data/org.gnome.TextEditor.desktop.in.in:21
 msgid "New Window"
 msgstr "Fereastră nouă"
+
+#: data/org.gnome.TextEditor.metainfo.xml.in.in:7
+#: src/editor-application-actions.c:202
+msgid "The GNOME Project"
+msgstr "Proiectul GNOME"
 
 #: data/org.gnome.TextEditor.metainfo.xml.in.in:12
 msgid "Edit text files"
@@ -88,8 +99,8 @@ msgstr "Stil de alineat"
 msgid ""
 "Whether the editor should insert multiple spaces characters instead of tabs."
 msgstr ""
-"Dacă aplicația ar trebui să introducă mai multe spații mici în locul unuia "
-"mare."
+"Stabilește dacă aplicația ar trebui să introducă mai multe spații mici în "
+"locul unuia mare."
 
 #: data/org.gnome.TextEditor.gschema.xml:40
 msgid "Auto Indent"
@@ -124,7 +135,8 @@ msgstr "Arată numărul rândului"
 
 #: data/org.gnome.TextEditor.gschema.xml:58
 msgid "Whether line numbers should be displayed next to each line."
-msgstr "Dacă să se afișeze numărul rândului în dreptul fiecărui rând."
+msgstr ""
+"Stabilește dacă să se afișeze numărul rândului în dreptul fiecărui rând."
 
 #: data/org.gnome.TextEditor.gschema.xml:62
 msgid "Show Right Margin"
@@ -132,7 +144,8 @@ msgstr "Arată marginea din dreapta"
 
 #: data/org.gnome.TextEditor.gschema.xml:63
 msgid "Whether a margin line should be displayed on the right of the editor."
-msgstr "Dacă o linie de margine ar trebui afișată în dreapta paginii."
+msgstr ""
+"Stabilește dacă o linie de margine ar trebui afișată în dreapta paginii."
 
 #: data/org.gnome.TextEditor.gschema.xml:68
 msgid "Right Margin Position"
@@ -148,12 +161,8 @@ msgid "Show Overview Map"
 msgstr "Arată vederea de ansamblu"
 
 #: data/org.gnome.TextEditor.gschema.xml:74
-msgid ""
-"If enabled, an overview map of the file will be displayed to the side of the "
-"editor."
-msgstr ""
-"Dacă este activată, o vedere de ansamblu a fișierului va fi afișată în "
-"partea laterală a paginii."
+msgid "Whether to show an overview map of the document."
+msgstr "Stabilește dacă se afișează vederea de ansamblu a documentului."
 
 #: data/org.gnome.TextEditor.gschema.xml:78
 msgid "Show Background Grid"
@@ -178,7 +187,9 @@ msgstr "Automat pe un rând nou"
 
 #: data/org.gnome.TextEditor.gschema.xml:89
 msgid "Whether text should be wrapped."
-msgstr "Dacă textul să treacă automat pe un rând nou când ajunge la margine."
+msgstr ""
+"Stabilește dacă textul să treacă automat pe un rând nou când ajunge la "
+"margine."
 
 #: data/org.gnome.TextEditor.gschema.xml:93
 msgid "Use System Font"
@@ -187,7 +198,8 @@ msgstr "Folosește caracterele sistemului"
 #: data/org.gnome.TextEditor.gschema.xml:94
 msgid "Whether the default system monospace font should be used."
 msgstr ""
-"Dacă trebuie folosit tipul de caractere monospațiat utilizat de sistem."
+"Stabilește dacă trebuie folosit tipul de caractere monospațiat utilizat de "
+"sistem."
 
 #: data/org.gnome.TextEditor.gschema.xml:98
 msgid "Custom Font"
@@ -312,10 +324,6 @@ msgstr "Nu s-a putut găsi proprietatea %s în %s"
 msgid "Failed to retrieve va_list value: %s"
 msgstr "Nu s-a putut obține valoarea va_list: %s"
 
-#: src/editor-application-actions.c:202
-msgid "The GNOME Project"
-msgstr "Proiectul GNOME"
-
 #: src/editor-application-actions.c:215
 msgid "translator-credits"
 msgstr ""
@@ -331,8 +339,9 @@ msgstr "Să șterg cronologia fișierelor?"
 msgid "This action cannot be undone"
 msgstr "Această acțiune nu poate fi anulată"
 
-#: src/editor-application-actions.c:352 src/editor-save-changes-dialog.c:260
-#: src/editor-window-actions.c:115 src/editor-window-actions.c:219
+#: src/editor-application-actions.c:352 src/editor-encoding-dialog.c:235
+#: src/editor-save-changes-dialog.c:263 src/editor-window-actions.c:115
+#: src/editor-window-actions.c:219
 msgid "_Cancel"
 msgstr "_Anulează"
 
@@ -340,47 +349,59 @@ msgstr "_Anulează"
 msgid "_Clear All"
 msgstr "Ște_rge tot"
 
-#: src/editor-application.c:531
+#: src/editor-application.c:534
 msgid "Standard input was requested multiple times. Ignoring request."
 msgstr "Intrarea standard a fost cerută de mai multe ori. Se ignoră cererea."
 
-#: src/editor-application.c:535
+#: src/editor-application.c:538
 msgid "Standard input is not supported on this platform. Ignoring request."
 msgstr ""
 "Intrarea standard nu este acceptată pe această platformă. Se ignoră cererea."
 
-#: src/editor-application.c:638
+#: src/editor-application.c:641
 msgid "Bugs may be reported at:"
 msgstr "Defecțiunile pot fi raportate la:"
 
-#: src/editor-application.c:640
+#: src/editor-application.c:643
 msgid "[FILES…]"
 msgstr "[FIȘIERE…]"
 
-#: src/editor-application.c:764
+#: src/editor-application.c:769
 msgid "Do not restore session at startup"
 msgstr "Nu recupera sesiunea la pornire"
 
-#: src/editor-application.c:765
+#: src/editor-application.c:770
 msgid "Open provided files in a new window"
 msgstr "Deschide fișierele furnizate într-o fereastră nouă"
 
-#: src/editor-application.c:766
+#: src/editor-application.c:771
 msgid "Run a new instance of Text Editor (implies --ignore-session)"
 msgstr "Pornește o nouă instanță a aplicației (implică --ignore-session)."
 
-#: src/editor-application.c:767
+#: src/editor-application.c:772
 msgid "Print version information and exit"
 msgstr "Tipărește informațiile versiunii și închide"
 
-#: src/editor-document.c:2285
+#: src/editor-document.c:2278
 msgid "[Read-Only]"
 msgstr "[Doar citire]"
 
-#: src/editor-document.c:2510 src/editor-page.c:1125
+#: src/editor-document.c:2509 src/editor-page.c:1384
 #: src/editor-sidebar-item.c:500
 msgid "New Document"
 msgstr "Document nou"
+
+#: src/editor-encoding-dialog.c:232
+msgid "Reload with a Different Encoding?"
+msgstr "Se reîncarcă cu o codare diferită?"
+
+#: src/editor-encoding-dialog.c:233 src/editor-window-actions.c:213
+msgid "Unsaved changes will be permanently lost."
+msgstr "Modificările nesalvate vor fi pierdute definitiv."
+
+#: src/editor-encoding-dialog.c:236
+msgid "_Discard Changes and Reload"
+msgstr "_Nu salva modificările și reîncarcă"
 
 #: src/editor-encoding-dialog.ui:5
 msgid "Change Encoding"
@@ -423,72 +444,79 @@ msgstr "Spațiu"
 msgid "Tab"
 msgstr "Tasta Tab"
 
-#: src/editor-info-bar.c:108
-msgid "_Discard Changes and Reload"
-msgstr "_Nu salva modificările și reîncarcă"
+#: src/editor-info-bar.c:90
+msgid "Some Characters Could Not Be Read"
+msgstr "Nu s-au putut citi unele caractere"
 
-#: src/editor-info-bar.c:112
-msgid "File Has Changed on Disk"
-msgstr "Fișierul a fost modificat pe disc"
+#: src/editor-info-bar.c:91
+msgid "Change _Encoding…"
+msgstr "Schimbă codar_ea…"
 
-#: src/editor-info-bar.c:113
-msgid "The file has been changed by another program."
-msgstr "Fișierul a fost modificat de către un alt program."
-
-#: src/editor-info-bar.c:122 src/editor-window.ui:371
-msgid "Save _As…"
-msgstr "S_alvează cu nume…"
-
-#: src/editor-info-bar.c:124 src/editor-info-bar.ui:73
-msgid "Document Restored"
-msgstr "Document recuperat"
-
-#: src/editor-info-bar.c:125 src/editor-info-bar.ui:84
-msgid "Unsaved document has been restored."
-msgstr "Documentul nesalvat a fost recuperat."
-
-#: src/editor-info-bar.c:131 src/editor-info-bar.ui:99
-msgid "_Save…"
-msgstr "_Salvează…"
-
-#: src/editor-info-bar.c:133 src/editor-info-bar.ui:93
-msgid "_Discard…"
-msgstr "_Nu salva…"
-
-#: src/editor-info-bar.c:136
-msgid "Draft Changes Restored"
-msgstr "Modificări recuperate ale ciornei"
-
-#: src/editor-info-bar.c:137
-msgid "Unsaved changes to the document have been restored."
-msgstr "Modificările nesalvate ale documentului au fost recuperate."
-
-#: src/editor-info-bar.ui:19
+#: src/editor-info-bar.c:96 src/editor-info-bar.c:244
 msgid "Could Not Open File"
 msgstr "Nu s-a putut deschide fișierul"
 
-#: src/editor-info-bar.ui:38
+#: src/editor-info-bar.c:97 src/editor-info-bar.c:118
+msgid "_Review…"
+msgstr "Ve_rifică…"
+
+#: src/editor-info-bar.c:102
+msgid "File Has Changed on Disk"
+msgstr "Fișierul a fost modificat pe disc"
+
+#: src/editor-info-bar.c:103
+msgid "_Discard and Reload"
+msgstr "_Nu salva și reîncarcă"
+
+#: src/editor-info-bar.c:110
+msgid "Document Restored"
+msgstr "Document recuperat"
+
+#: src/editor-info-bar.c:115
+msgid "Draft Changes Restored"
+msgstr "Modificări recuperate ale ciornei"
+
+#: src/editor-info-bar.c:246 src/editor-page.c:1479 src/editor-window.ui:586
+msgid "_Close"
+msgstr "În_chide"
+
+#: src/editor-info-bar.c:247
 msgid "_Retry"
 msgstr "_Reîncearcă"
 
-#: src/editor-info-bar.ui:51
+#: src/editor-info-bar.c:252
 msgid "Open As _Administrator"
 msgstr "Deschide ca _administrator"
 
-#: src/editor-info-bar.ui:116
-msgid "Invalid Characters Detected"
-msgstr "Caractere neacceptate detectate"
-
-#: src/editor-info-bar.ui:127
-msgid ""
-"There was an encoding conversion error so a fallback character was used."
+#: src/editor-info-bar.c:267
+msgid "An unsaved document has been restored. You can save it or keep editing."
 msgstr ""
-"A apărut o eroare la conversia codării, prin urmare s-a utilizat un caracter "
-"de rezervă."
+"Un document nesalvat a fost recuperat. Poate fi salvat sau se poate continua "
+"modificarea lui."
 
-#: src/editor-info-bar.ui:136
-msgid "Change _Encoding…"
-msgstr "Schimbă codar_ea…"
+#: src/editor-info-bar.c:268
+msgid ""
+"Unsaved changes have been restored. You can save or discard them, or keep "
+"editing."
+msgstr ""
+"Modificările nesalvate au fost recuperate. Pot fi salvate, anulate sau se "
+"poate continua modificarea."
+
+#: src/editor-info-bar.c:269
+msgid "_Keep Editing"
+msgstr "Continuă _modificarea"
+
+#: src/editor-info-bar.c:271 src/editor-window.ui:505
+msgid "Save _As…"
+msgstr "S_alvează cu nume…"
+
+#: src/editor-info-bar.c:274
+msgid "_Discard…"
+msgstr "_Nu salva…"
+
+#: src/editor-info-bar.c:275
+msgid "_Save…"
+msgstr "_Salvează…"
 
 #: src/editor-language-dialog.c:248
 msgid "Other Document Types"
@@ -520,47 +548,43 @@ msgstr "Windows (CR+LF)"
 msgid "Mac OS Classic (CR)"
 msgstr "Mac OS Clasic (CR)"
 
-#: src/editor-open-popover.ui:25
+#: src/editor-open-view.ui:8
 msgid "Search documents"
 msgstr "Caută documente"
 
-#: src/editor-open-popover.ui:45
-msgid "Open New Document"
-msgstr "Deschide un document nou"
-
-#: src/editor-open-popover.ui:80
+#: src/editor-open-view.ui:49
 msgid "No Recent Documents"
 msgstr "Niciun document recent"
 
-#: src/editor-page.c:1151 src/editor-properties.c:617
+#: src/editor-open-view.ui:139 src/editor-open-view.ui:180
+msgid "Open New Document"
+msgstr "Deschide un document nou"
+
+#: src/editor-page.c:1410 src/editor-properties.c:617
 #: src/editor-sidebar-item.c:101
 msgid "Draft"
 msgstr "Ciornă"
 
 #. translators: %s is replaced with the path on the filesystem
-#: src/editor-page.c:1163
+#: src/editor-page.c:1422
 #, c-format
 msgid "%s (Administrator)"
 msgstr "%s (Administrator)"
 
-#: src/editor-page.c:1219
+#: src/editor-page.c:1478
 msgid "Failed to save document"
 msgstr "Nu s-a putut salva documentul"
 
-#: src/editor-page.c:1220 src/editor-window.ui:451
-msgid "_Close"
-msgstr "În_chide"
-
-#: src/editor-page.c:1484
+#: src/editor-page.c:1743
 #, c-format
 msgid "Ln %u, Col %u"
 msgstr "Rân %u, Col %u"
 
-#: src/editor-page.ui:94
+#: src/editor-page.ui:100
 msgid "Go to Line"
 msgstr "Du-te la rândul"
 
-#: src/editor-page.ui:111
+#: src/editor-page.ui:117
 msgid "Go"
 msgstr "Du-te"
 
@@ -733,19 +757,19 @@ msgstr "Caractere, fără spații"
 msgid "All Characters"
 msgstr "Toate caracterele"
 
-#: src/editor-save-changes-dialog.c:254 src/editor-window-actions.c:220
+#: src/editor-save-changes-dialog.c:257 src/editor-window-actions.c:220
 msgid "_Discard"
 msgstr "_Nu salva"
 
-#: src/editor-save-changes-dialog.c:254
+#: src/editor-save-changes-dialog.c:257
 msgid "_Discard All"
 msgstr "_Nu salva nimic"
 
-#: src/editor-save-changes-dialog.c:256
+#: src/editor-save-changes-dialog.c:259
 msgid "Save Changes?"
 msgstr "Să salvez modificările?"
 
-#: src/editor-save-changes-dialog.c:257
+#: src/editor-save-changes-dialog.c:260
 msgid ""
 "Open documents contain unsaved changes. Changes which are not saved will be "
 "permanently lost."
@@ -753,62 +777,62 @@ msgstr ""
 "Documentele deschise conțin modificări nesalvate. Modificările care nu sunt "
 "salvate vor fi pierdute definitiv."
 
-#: src/editor-save-changes-dialog.c:262 src/editor-window-actions.c:116
-#: src/editor-window.ui:365
+#: src/editor-save-changes-dialog.c:265 src/editor-window-actions.c:116
+#: src/editor-window.ui:499
 msgid "_Save"
 msgstr "_Salvează"
 
-#: src/editor-save-changes-dialog.c:294
+#: src/editor-save-changes-dialog.c:297
 msgid "Untitled Document"
 msgstr "Document fără titlu"
 
 #. translators: %s is replaced with the title of the file
-#: src/editor-save-changes-dialog.c:297
+#: src/editor-save-changes-dialog.c:300
 #, c-format
 msgid "%s (new)"
 msgstr "%s (nou)"
 
-#: src/editor-search-bar.ui:36 src/editor-search-bar.ui:38
+#: src/editor-search-bar.ui:37 src/editor-search-bar.ui:39
 msgid "Replace"
 msgstr "Înlocuiește"
 
-#: src/editor-search-bar.ui:57
+#: src/editor-search-bar.ui:54
 msgid "Previous Match"
 msgstr "Potrivirea anterioară"
 
-#: src/editor-search-bar.ui:70
+#: src/editor-search-bar.ui:67
 msgid "Next Match"
 msgstr "Potrivirea următoare"
 
-#: src/editor-search-bar.ui:86
+#: src/editor-search-bar.ui:79
 msgid "Search & Replace"
 msgstr "Caută și înlocuiește"
 
-#: src/editor-search-bar.ui:101
+#: src/editor-search-bar.ui:90
 msgid "Search Options"
 msgstr "Opțiuni de căutare"
 
-#: src/editor-search-bar.ui:119
+#: src/editor-search-bar.ui:104
 msgid "Close Search"
 msgstr "Închide căutarea"
 
-#: src/editor-search-bar.ui:137
+#: src/editor-search-bar.ui:118
 msgid "_Replace"
 msgstr "Înlocui_ește"
 
-#: src/editor-search-bar.ui:151
+#: src/editor-search-bar.ui:128
 msgid "Replace _All"
 msgstr "Înlocuiește to_ate"
 
-#: src/editor-search-bar.ui:170
+#: src/editor-search-bar.ui:314
 msgid "Re_gular Expressions"
 msgstr "Expresii re_gulate"
 
-#: src/editor-search-bar.ui:174
+#: src/editor-search-bar.ui:318
 msgid "_Case Sensitive"
 msgstr "Distinge majus_cule"
 
-#: src/editor-search-bar.ui:178
+#: src/editor-search-bar.ui:322
 msgid "Match Whole _Word Only"
 msgstr "_Doar cuvinte întregi"
 
@@ -850,23 +874,23 @@ msgstr "Stil întunecos"
 msgid "Dark style"
 msgstr "Stil întunecos"
 
-#: src/editor-utils.c:355
+#: src/editor-utils.c:342
 msgid "Just now"
 msgstr "Acum"
 
-#: src/editor-utils.c:357
+#: src/editor-utils.c:344
 msgid "An hour ago"
 msgstr "Acum o oră"
 
-#: src/editor-utils.c:359
+#: src/editor-utils.c:346
 msgid "Yesterday"
 msgstr "Ieri"
 
-#: src/editor-utils.c:365
+#: src/editor-utils.c:352
 msgid "About a year ago"
 msgstr "Acum un an"
 
-#: src/editor-utils.c:369
+#: src/editor-utils.c:356
 #, c-format
 msgid "About %u year ago"
 msgid_plural "About %u years ago"
@@ -884,135 +908,139 @@ msgstr "Salvarea modificărilor va înlocui versiunea salvată anterior."
 msgid "Save Changes to “%s”?"
 msgstr "Să salvez modificările la „%s”?"
 
-#: src/editor-window-actions.c:213
-msgid "Unsaved changes will be permanently lost."
-msgstr "Modificările nesalvate vor fi pierdute definitiv."
-
 #. translators: %s is replaced with the document title
 #: src/editor-window-actions.c:216
 #, c-format
 msgid "Discard Changes to “%s”?"
 msgstr "Nu se salvează modificările la „%s”?"
 
-#: src/editor-window-actions.c:384
+#: src/editor-window-actions.c:379
 msgid "All Files"
 msgstr "Toate fișierele"
 
-#: src/editor-window-actions.c:389
+#: src/editor-window-actions.c:384
 msgid "Text Files"
 msgstr "Fișiere text"
 
-#: src/editor-window.c:423
+#: src/editor-window.c:535
 msgid "Zoom In"
 msgstr "Mărește"
 
-#: src/editor-window.c:426
+#: src/editor-window.c:538
 msgid "Zoom in"
 msgstr "Mărește"
 
-#: src/editor-window.c:436
+#: src/editor-window.c:548
 msgid "Zoom Out"
 msgstr "Micșorează"
 
-#: src/editor-window.c:439
+#: src/editor-window.c:551
 msgid "Zoom out"
 msgstr "Micșorează"
 
-#: src/editor-window.c:444
+#: src/editor-window.c:556
 msgid "Reset Zoom"
 msgstr "Zoom inițial"
 
 #. translators: the first %s is replaced with the title, the second %s is replaced with the subtitle
-#: src/editor-window.c:690
+#: src/editor-window.c:851
 #, c-format
 msgid "%s (%s) - Text Editor"
 msgstr "%s (%s) - Text"
 
-#: src/editor-window.c:1167
+#: src/editor-window.c:1476
 msgid "There are unsaved documents"
 msgstr "Există documente nesalvate"
 
-#: src/editor-window.ui:81
-msgid "Open a Document"
-msgstr "Deschide un document"
-
-#: src/editor-window.ui:82
-msgid "Create a new document (Ctrl+N), or open an existing one (Ctrl+O)"
-msgstr "Creează un document nou (Ctrl+N) sau deschide unul existent (Ctrl+O)"
-
-#: src/editor-window.ui:93
-msgid "_New Empty File"
-msgstr "Fișier _nou gol"
-
-#: src/editor-window.ui:166
-msgid "Recently Used Documents"
-msgstr "Documente utilizate recent"
-
-#: src/editor-window.ui:191
-msgid "_Open"
-msgstr "D_eschide"
-
-#: src/editor-window.ui:224
+#: src/editor-window.ui:125
 msgid "New Tab"
 msgstr "Filă nouă"
 
-#: src/editor-window.ui:229 src/editor-window.ui:403
-msgid "Leave Fullscreen"
-msgstr "Micșorează fereastra"
-
-#: src/editor-window.ui:237
+#: src/editor-window.ui:130 src/editor-window.ui:352 src/editor-window.ui:438
 msgid "Main Menu"
 msgstr "Opțiuni"
 
-#: src/editor-window.ui:244
+#: src/editor-window.ui:137
 msgid "Document Properties"
 msgstr "Proprietăți document"
 
-#: src/editor-window.ui:357
+#: src/editor-window.ui:187
+msgid "Open a Document"
+msgstr "Deschide un document"
+
+#: src/editor-window.ui:188
+msgid "Create a new document (Ctrl+N), or open an existing one (Ctrl+O)"
+msgstr "Creează un document nou (Ctrl+N) sau deschide unul existent (Ctrl+O)"
+
+#: src/editor-window.ui:200
+msgid "_New Empty File"
+msgstr "Fișier _nou gol"
+
+#: src/editor-window.ui:209 src/editor-window.ui:537
+msgid "Leave Fullscreen"
+msgstr "Micșorează fereastra"
+
+#: src/editor-window.ui:240
+msgid "_Open"
+msgstr "D_eschide"
+
+#: src/editor-window.ui:242 src/editor-window.ui:410
+msgid "Recently Used Documents"
+msgstr "Documente utilizate recent"
+
+#: src/editor-window.ui:423 src/editor-window.ui:426
+msgid "Overview Map"
+msgstr "Vederea de ansamblu"
+
+#: src/editor-window.ui:482
 msgid "_New Window"
 msgstr "_Fereastră nouă"
 
-#: src/editor-window.ui:377
+#: src/editor-window.ui:490
+msgid "Show Open Tabs"
+msgstr "Arată filele deschise"
+
+#: src/editor-window.ui:511
 msgid "_Discard Changes…"
 msgstr "_Nu salva modificările…"
 
-#: src/editor-window.ui:384
+#: src/editor-window.ui:518
 msgid "_Find/Replace…"
 msgstr "_Caută/Înlocuiește…"
 
-#: src/editor-window.ui:390
+#: src/editor-window.ui:524
 msgid "_Print…"
 msgstr "_Tipărește…"
 
-#: src/editor-window.ui:397
+#: src/editor-window.ui:531
 msgid "Fullscreen"
 msgstr "Pe tot ecranul"
 
-#: src/editor-window.ui:411
+#: src/editor-window.ui:545
 msgid "P_references"
 msgstr "P_referințe"
 
-#: src/editor-window.ui:416
+#: src/editor-window.ui:550
 msgid "_Keyboard Shortcuts"
 msgstr "Scurtături de _tastatură"
 
-#: src/editor-window.ui:420
+#: src/editor-window.ui:555
 msgid "A_bout Text Editor"
 msgstr "D_espre Text"
 
-#: src/editor-window.ui:428
+#: src/editor-window.ui:563
 msgid "Move _Left"
 msgstr "Mută _la stânga"
 
-#: src/editor-window.ui:433
+#: src/editor-window.ui:568
 msgid "Move _Right"
 msgstr "Mută la d_reapta"
 
-#: src/editor-window.ui:440
+#: src/editor-window.ui:575
 msgid "_Move to New Window"
 msgstr "_Mută într-o fereastră nouă"
 
-#: src/editor-window.ui:447
+#: src/editor-window.ui:582
 msgid "Close _Other Tabs"
 msgstr "Închide celel_alte file"
 
