@@ -6,17 +6,19 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-text-editor\n"
-"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2026-05-22 11:52+0000\n"
-"PO-Revision-Date: 2026-10-09 13:44+0000\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/chergert/gnome-text-editor/"
+"issues\n"
+"POT-Creation-Date: 2026-12-02 18:20+0000\n"
+"PO-Revision-Date: 2026-12-14 11:18+0400\n"
 "Last-Translator: Nicat Məmmədov <n1c4t97@gmail.com>\n"
 "Language-Team: Azerbaijani <az@li.org>\n"
+"Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Launchpad-Export-Date: 2026-10-09 13:52+0000\n"
-"X-Generator: Launchpad (build bf29148d11b470041bb212667dd016db93d0a408)\n"
+"X-Generator: Poedit 3.10\n"
 
 #: data/org.gnome.TextEditor.desktop.in.in:3
 msgid "write;notepad;"
@@ -25,7 +27,7 @@ msgstr "yaz;qeyd;dəftəri;"
 #: data/org.gnome.TextEditor.desktop.in.in:7
 #: data/org.gnome.TextEditor.desktop.in.in:8
 #: data/org.gnome.TextEditor.metainfo.xml.in.in:10
-#: src/editor-application-actions.c:200 src/editor-window.c:1288
+#: src/editor-application-actions.c:200 src/editor-window.c:1597
 msgid "Text Editor"
 msgstr "Mətn redaktoru"
 
@@ -36,6 +38,11 @@ msgstr "Mətn fayllarına baxın və redaktə edin"
 #: data/org.gnome.TextEditor.desktop.in.in:21
 msgid "New Window"
 msgstr "Yeni pəncərə"
+
+#: data/org.gnome.TextEditor.metainfo.xml.in.in:7
+#: src/editor-application-actions.c:202
+msgid "The GNOME Project"
+msgstr "GNOME Layihəsi"
 
 #: data/org.gnome.TextEditor.metainfo.xml.in.in:12
 msgid "Edit text files"
@@ -94,8 +101,7 @@ msgid "Auto Indent"
 msgstr "Avtomatik abzaslama"
 
 #: data/org.gnome.TextEditor.gschema.xml:41
-msgid ""
-"Automatically indent new lines copying the previous line's indentation."
+msgid "Automatically indent new lines copying the previous line's indentation."
 msgstr ""
 "Əvvəlki sətrin abzasını əsas götürərək yeni sətirləri avtomatik abzaslayın."
 
@@ -147,21 +153,16 @@ msgid "Show Overview Map"
 msgstr "İcmal xəritəsini göstər"
 
 #: data/org.gnome.TextEditor.gschema.xml:74
-msgid ""
-"If enabled, an overview map of the file will be displayed to the side of the "
-"editor."
-msgstr ""
-"Aktiv edildikdə faylın icmal xəritəsi redaktorun yanında göstəriləcək."
+msgid "Whether to show an overview map of the document."
+msgstr "Sənədin icmal xəritəsinin göstərilib-göstərilməməsi."
 
 #: data/org.gnome.TextEditor.gschema.xml:78
 msgid "Show Background Grid"
 msgstr "Arxa plan torunu göstər"
 
 #: data/org.gnome.TextEditor.gschema.xml:79
-msgid ""
-"If enabled, a blueprint style grid is printed on the editor background."
-msgstr ""
-"Aktiv edildikdə redaktorun arxa fonunda çertyoj üslub toru çap olunur."
+msgid "If enabled, a blueprint style grid is printed on the editor background."
+msgstr "Aktiv edildikdə redaktorun arxa fonunda çertyoj üslub toru çap olunur."
 
 #: data/org.gnome.TextEditor.gschema.xml:83
 msgid "Highlight current line"
@@ -241,8 +242,7 @@ msgstr "Pəncərəni yenidən rənglə"
 
 #: data/org.gnome.TextEditor.gschema.xml:124
 msgid "Use the style-scheme to recolor the application window."
-msgstr ""
-"Tətbiq pəncərəsini yenidən rəngləmək üçün üslub sxemindən istifadə et."
+msgstr "Tətbiq pəncərəsini yenidən rəngləmək üçün üslub sxemindən istifadə et."
 
 #: data/org.gnome.TextEditor.gschema.xml:132
 msgid "Keybindings"
@@ -286,7 +286,7 @@ msgstr "Sətir hündürlüyü"
 
 #: data/org.gnome.TextEditor.gschema.xml:154
 msgid "The line height to use for the selected font."
-msgstr "Seçilmiş şrift üçün sətir hündürlüyü"
+msgstr "Seçilmiş şrift üçün sətir hündürlüyü."
 
 #: data/org.gnome.TextEditor.gschema.xml:158
 msgid "Highlight Matching Brackets"
@@ -306,10 +306,6 @@ msgstr "%s içindən %s özəlliyi tapılmadı"
 msgid "Failed to retrieve va_list value: %s"
 msgstr "va_list dəyəri əldə edilə bilmədi: %s"
 
-#: src/editor-application-actions.c:202
-msgid "The GNOME Project"
-msgstr "GNOME Layihəsi"
-
 #: src/editor-application-actions.c:215
 msgid "translator-credits"
 msgstr ""
@@ -324,8 +320,9 @@ msgstr "Fayl tarixçəsi təmizlənsin?"
 msgid "This action cannot be undone"
 msgstr "Bu əməliyyat geri qaytarıla bilməz"
 
-#: src/editor-application-actions.c:352 src/editor-save-changes-dialog.c:260
-#: src/editor-window-actions.c:115 src/editor-window-actions.c:219
+#: src/editor-application-actions.c:352 src/editor-encoding-dialog.c:235
+#: src/editor-save-changes-dialog.c:263 src/editor-window-actions.c:115
+#: src/editor-window-actions.c:219
 msgid "_Cancel"
 msgstr "_İmtina"
 
@@ -333,47 +330,58 @@ msgstr "_İmtina"
 msgid "_Clear All"
 msgstr "Hamısını _təmizlə"
 
-#: src/editor-application.c:531
+#: src/editor-application.c:534
 msgid "Standard input was requested multiple times. Ignoring request."
 msgstr "Standart daxiletmə bir neçə dəfə sorğulandı. Sorğu nəzərə alınmır."
 
-#: src/editor-application.c:535
+#: src/editor-application.c:538
 msgid "Standard input is not supported on this platform. Ignoring request."
-msgstr ""
-"Standart daxiletmə bu platformada dəstəklənmir. Sorğu nəzərə alınmır."
+msgstr "Standart daxiletmə bu platformada dəstəklənmir. Sorğu nəzərə alınmır."
 
-#: src/editor-application.c:638
+#: src/editor-application.c:641
 msgid "Bugs may be reported at:"
 msgstr "Texniki xətalar burada bildirmək olar:"
 
-#: src/editor-application.c:640
+#: src/editor-application.c:643
 msgid "[FILES…]"
 msgstr "[FAYLLAR…]"
 
-#: src/editor-application.c:764
+#: src/editor-application.c:769
 msgid "Do not restore session at startup"
 msgstr "Başlanğıcda oturumu bərpa etmə"
 
-#: src/editor-application.c:765
+#: src/editor-application.c:770
 msgid "Open provided files in a new window"
 msgstr "Verilən faylları yeni pəncərədə aç"
 
-#: src/editor-application.c:766
+#: src/editor-application.c:771
 msgid "Run a new instance of Text Editor (implies --ignore-session)"
 msgstr "Mətn redaktorunun yeni nüsxəsini işə sal (--ignore-session deməkdir)"
 
-#: src/editor-application.c:767
+#: src/editor-application.c:772
 msgid "Print version information and exit"
 msgstr "Versiya məlumatını çap et və çıx"
 
-#: src/editor-document.c:2285
+#: src/editor-document.c:2278
 msgid "[Read-Only]"
 msgstr "[YALNIZ OXUMAQ ÜÇÜN]"
 
-#: src/editor-document.c:2510 src/editor-page.c:1125
+#: src/editor-document.c:2509 src/editor-page.c:1384
 #: src/editor-sidebar-item.c:500
 msgid "New Document"
 msgstr "Yeni sənəd"
+
+#: src/editor-encoding-dialog.c:232
+msgid "Reload with a Different Encoding?"
+msgstr "Fərqli kodlaşdırma ilə yenidən yüklənsin?"
+
+#: src/editor-encoding-dialog.c:233 src/editor-window-actions.c:213
+msgid "Unsaved changes will be permanently lost."
+msgstr "Saxlanılmamış dəyişikliklər həmişəlik itəcək."
+
+#: src/editor-encoding-dialog.c:236
+msgid "_Discard Changes and Reload"
+msgstr "Dəyişiklikləri _ləğv et və yenidən yüklə"
 
 #: src/editor-encoding-dialog.ui:5
 msgid "Change Encoding"
@@ -417,72 +425,79 @@ msgstr "Boşluq"
 msgid "Tab"
 msgstr "Tab"
 
-#: src/editor-info-bar.c:108
-msgid "_Discard Changes and Reload"
-msgstr "Dəyişiklikləri _ləğv et və yenidən yüklə"
+#: src/editor-info-bar.c:90
+msgid "Some Characters Could Not Be Read"
+msgstr "Bəzi simvollar oxuna bilmədi"
 
-#: src/editor-info-bar.c:112
-msgid "File Has Changed on Disk"
-msgstr "Fayl diskdə dəyişdirildi"
+#: src/editor-info-bar.c:91
+msgid "Change _Encoding…"
+msgstr "_Kodlaşdırmanı dəyiş…"
 
-#: src/editor-info-bar.c:113
-msgid "The file has been changed by another program."
-msgstr "Fayl başqa proqram tərəfindən dəyişdirilib."
-
-#: src/editor-info-bar.c:122 src/editor-window.ui:371
-msgid "Save _As…"
-msgstr "_Fərqli saxla…"
-
-#: src/editor-info-bar.c:124 src/editor-info-bar.ui:73
-msgid "Document Restored"
-msgstr "Sənəd bərpa olundu"
-
-#: src/editor-info-bar.c:125 src/editor-info-bar.ui:84
-msgid "Unsaved document has been restored."
-msgstr "Saxlanılmamış sənəd bərpa edildi"
-
-#: src/editor-info-bar.c:131 src/editor-info-bar.ui:99
-msgid "_Save…"
-msgstr "_Saxla..."
-
-#: src/editor-info-bar.c:133 src/editor-info-bar.ui:93
-msgid "_Discard…"
-msgstr "_Ləğv et..."
-
-#: src/editor-info-bar.c:136
-msgid "Draft Changes Restored"
-msgstr "Qaralama dəyişiklikləri bərpa edildi"
-
-#: src/editor-info-bar.c:137
-msgid "Unsaved changes to the document have been restored."
-msgstr "Sənəddəki saxlanılmamış dəyişikliklər bərpa edildi."
-
-#: src/editor-info-bar.ui:19
+#: src/editor-info-bar.c:96 src/editor-info-bar.c:244
 msgid "Could Not Open File"
 msgstr "Fayl açıla bilmədi"
 
-#: src/editor-info-bar.ui:38
+#: src/editor-info-bar.c:97 src/editor-info-bar.c:118
+msgid "_Review…"
+msgstr "_Nəzərdən keçir…"
+
+#: src/editor-info-bar.c:102
+msgid "File Has Changed on Disk"
+msgstr "Fayl diskdə dəyişdirildi"
+
+#: src/editor-info-bar.c:103
+msgid "_Discard and Reload"
+msgstr "_Ləğv et və yenidən yüklə"
+
+#: src/editor-info-bar.c:110
+msgid "Document Restored"
+msgstr "Sənəd bərpa olundu"
+
+#: src/editor-info-bar.c:115
+msgid "Draft Changes Restored"
+msgstr "Qaralama dəyişiklikləri bərpa edildi"
+
+#: src/editor-info-bar.c:246 src/editor-page.c:1479 src/editor-window.ui:586
+msgid "_Close"
+msgstr "_Bağla"
+
+#: src/editor-info-bar.c:247
 msgid "_Retry"
 msgstr "_Yenidən cəhd et"
 
-#: src/editor-info-bar.ui:51
+#: src/editor-info-bar.c:252
 msgid "Open As _Administrator"
 msgstr "_İnzibatçı kimi aç"
 
-#: src/editor-info-bar.ui:116
-msgid "Invalid Characters Detected"
-msgstr "Etibarsız simvol aşkarlandı"
-
-#: src/editor-info-bar.ui:127
-msgid ""
-"There was an encoding conversion error so a fallback character was used."
+#: src/editor-info-bar.c:267
+msgid "An unsaved document has been restored. You can save it or keep editing."
 msgstr ""
-"Kodlaşdırma çevrilməsi xətası baş verdi, buna görə ehtiyat simvoldan "
-"istifadə olundu."
+"Yadda saxlanılmamış sənəd bərpa edildi. Yadda saxlaya və ya redaktəyə davam "
+"edə bilərsiniz."
 
-#: src/editor-info-bar.ui:136
-msgid "Change _Encoding…"
-msgstr "_Kodlaşdırmanı dəyiş..."
+#: src/editor-info-bar.c:268
+msgid ""
+"Unsaved changes have been restored. You can save or discard them, or keep "
+"editing."
+msgstr ""
+"Yadda saxlanılmamış dəyişikliklər bərpa edildi. Onları yadda saxlaya və ya "
+"ləğv edə, yaxud redaktəyə davam edə bilərsiniz."
+
+#: src/editor-info-bar.c:269
+msgid "_Keep Editing"
+msgstr "Redaktəyə _davam et"
+
+#: src/editor-info-bar.c:271 src/editor-window.ui:505
+msgid "Save _As…"
+msgstr "_Fərqli saxla…"
+
+#: src/editor-info-bar.c:274
+msgid "_Discard…"
+msgstr "_Ləğv et…"
+
+#: src/editor-info-bar.c:275
+msgid "_Save…"
+msgstr "_Saxla…"
 
 #: src/editor-language-dialog.c:248
 msgid "Other Document Types"
@@ -514,47 +529,43 @@ msgstr "Windows (CR+LF)"
 msgid "Mac OS Classic (CR)"
 msgstr "Mac OS Klassik (CR)"
 
-#: src/editor-open-popover.ui:25
+#: src/editor-open-view.ui:8
 msgid "Search documents"
 msgstr "Sənəd axtar"
 
-#: src/editor-open-popover.ui:45
-msgid "Open New Document"
-msgstr "Yeni sənəd aç"
-
-#: src/editor-open-popover.ui:80
+#: src/editor-open-view.ui:49
 msgid "No Recent Documents"
 msgstr "Son istifadə olunan sənəd yoxdur"
 
-#: src/editor-page.c:1151 src/editor-properties.c:617
+#: src/editor-open-view.ui:139 src/editor-open-view.ui:180
+msgid "Open New Document"
+msgstr "Yeni sənəd aç"
+
+#: src/editor-page.c:1410 src/editor-properties.c:617
 #: src/editor-sidebar-item.c:101
 msgid "Draft"
 msgstr "Qaralama"
 
 #. translators: %s is replaced with the path on the filesystem
-#: src/editor-page.c:1163
+#: src/editor-page.c:1422
 #, c-format
 msgid "%s (Administrator)"
 msgstr "%s (İnzibatçı)"
 
-#: src/editor-page.c:1219
+#: src/editor-page.c:1478
 msgid "Failed to save document"
 msgstr "Sənəd saxlanıla bilmədi"
 
-#: src/editor-page.c:1220 src/editor-window.ui:451
-msgid "_Close"
-msgstr "_Bağla"
-
-#: src/editor-page.c:1484
+#: src/editor-page.c:1743
 #, c-format
 msgid "Ln %u, Col %u"
 msgstr "Sətir %u, Sütun %u"
 
-#: src/editor-page.ui:94
+#: src/editor-page.ui:100
 msgid "Go to Line"
 msgstr "Sətrə get"
 
-#: src/editor-page.ui:111
+#: src/editor-page.ui:117
 msgid "Go"
 msgstr "Get"
 
@@ -674,7 +685,7 @@ msgstr "Fayl: %s"
 
 #. Translators: %N is the current page number, %Q is the total
 #. * number of pages (ex. Page 2 of 10)
-#. 
+#.
 #: src/editor-print-operation.c:196
 msgid "Page %N of %Q"
 msgstr "%Q səhifədən %N. səhifə"
@@ -727,19 +738,19 @@ msgstr "Simvollar, Boşluqsuz"
 msgid "All Characters"
 msgstr "Bütün simvollar"
 
-#: src/editor-save-changes-dialog.c:254 src/editor-window-actions.c:220
+#: src/editor-save-changes-dialog.c:257 src/editor-window-actions.c:220
 msgid "_Discard"
 msgstr "_Ləğv et"
 
-#: src/editor-save-changes-dialog.c:254
+#: src/editor-save-changes-dialog.c:257
 msgid "_Discard All"
 msgstr "_Hamısını ləğv et"
 
-#: src/editor-save-changes-dialog.c:256
+#: src/editor-save-changes-dialog.c:259
 msgid "Save Changes?"
 msgstr "Dəyişikliklər saxlanılsın?"
 
-#: src/editor-save-changes-dialog.c:257
+#: src/editor-save-changes-dialog.c:260
 msgid ""
 "Open documents contain unsaved changes. Changes which are not saved will be "
 "permanently lost."
@@ -747,62 +758,62 @@ msgstr ""
 "Açıq sənədlərdə yadda saxlanılmamış dəyişikliklər var. Yadda saxlanılmayan "
 "dəyişikliklər həmişəlik itəcək."
 
-#: src/editor-save-changes-dialog.c:262 src/editor-window-actions.c:116
-#: src/editor-window.ui:365
+#: src/editor-save-changes-dialog.c:265 src/editor-window-actions.c:116
+#: src/editor-window.ui:499
 msgid "_Save"
 msgstr "_Saxla"
 
-#: src/editor-save-changes-dialog.c:294
+#: src/editor-save-changes-dialog.c:297
 msgid "Untitled Document"
 msgstr "Adsız sənəd"
 
 #. translators: %s is replaced with the title of the file
-#: src/editor-save-changes-dialog.c:297
+#: src/editor-save-changes-dialog.c:300
 #, c-format
 msgid "%s (new)"
 msgstr "%s (yeni)"
 
-#: src/editor-search-bar.ui:36 src/editor-search-bar.ui:38
+#: src/editor-search-bar.ui:37 src/editor-search-bar.ui:39
 msgid "Replace"
 msgstr "Əvəz et"
 
-#: src/editor-search-bar.ui:57
+#: src/editor-search-bar.ui:54
 msgid "Previous Match"
 msgstr "Öncəki uyğunluq"
 
-#: src/editor-search-bar.ui:70
+#: src/editor-search-bar.ui:67
 msgid "Next Match"
 msgstr "Növbəti uyğunluq"
 
-#: src/editor-search-bar.ui:86
+#: src/editor-search-bar.ui:79
 msgid "Search & Replace"
 msgstr "Axtar və əvəz et"
 
-#: src/editor-search-bar.ui:101
+#: src/editor-search-bar.ui:90
 msgid "Search Options"
 msgstr "Axtarış seçimləri"
 
-#: src/editor-search-bar.ui:119
+#: src/editor-search-bar.ui:104
 msgid "Close Search"
 msgstr "Axtarışı bağla"
 
-#: src/editor-search-bar.ui:137
+#: src/editor-search-bar.ui:118
 msgid "_Replace"
 msgstr "_Əvəz et"
 
-#: src/editor-search-bar.ui:151
+#: src/editor-search-bar.ui:128
 msgid "Replace _All"
 msgstr "_Hamısını əvəz et"
 
-#: src/editor-search-bar.ui:170
+#: src/editor-search-bar.ui:314
 msgid "Re_gular Expressions"
 msgstr "_Rasional ifadə"
 
-#: src/editor-search-bar.ui:174
+#: src/editor-search-bar.ui:318
 msgid "_Case Sensitive"
 msgstr "_Böyük-kiçik hərflərə həssas"
 
-#: src/editor-search-bar.ui:178
+#: src/editor-search-bar.ui:322
 msgid "Match Whole _Word Only"
 msgstr "Yalnız tam _sözləri uyğunlaşdır"
 
@@ -844,23 +855,23 @@ msgstr "Qaranlıq üslub"
 msgid "Dark style"
 msgstr "Qaranlıq üslub"
 
-#: src/editor-utils.c:355
+#: src/editor-utils.c:342
 msgid "Just now"
 msgstr "İndicə"
 
-#: src/editor-utils.c:357
+#: src/editor-utils.c:344
 msgid "An hour ago"
 msgstr "Bir saat əvvəl"
 
-#: src/editor-utils.c:359
+#: src/editor-utils.c:346
 msgid "Yesterday"
 msgstr "Dünən"
 
-#: src/editor-utils.c:365
+#: src/editor-utils.c:352
 msgid "About a year ago"
 msgstr "Təxminən bir il əvvəl"
 
-#: src/editor-utils.c:369
+#: src/editor-utils.c:356
 #, c-format
 msgid "About %u year ago"
 msgid_plural "About %u years ago"
@@ -879,135 +890,139 @@ msgstr ""
 msgid "Save Changes to “%s”?"
 msgstr "\"%s\" faylına edilmiş dəyişikliklər saxlanılsın?"
 
-#: src/editor-window-actions.c:213
-msgid "Unsaved changes will be permanently lost."
-msgstr "Saxlanılmamış dəyişikliklər həmişəlik itəcək."
-
 #. translators: %s is replaced with the document title
 #: src/editor-window-actions.c:216
 #, c-format
 msgid "Discard Changes to “%s”?"
 msgstr "\"%s\" faylına edilmiş dəyişikliklər ləğv edilsin?"
 
-#: src/editor-window-actions.c:384
+#: src/editor-window-actions.c:379
 msgid "All Files"
 msgstr "Bütün fayllar"
 
-#: src/editor-window-actions.c:389
+#: src/editor-window-actions.c:384
 msgid "Text Files"
 msgstr "Mətn faylları"
 
-#: src/editor-window.c:423
+#: src/editor-window.c:535
 msgid "Zoom In"
 msgstr "Yaxınlaşdır"
 
-#: src/editor-window.c:426
+#: src/editor-window.c:538
 msgid "Zoom in"
 msgstr "Yaxınlaşdır"
 
-#: src/editor-window.c:436
+#: src/editor-window.c:548
 msgid "Zoom Out"
 msgstr "Uzaqlaşdır"
 
-#: src/editor-window.c:439
+#: src/editor-window.c:551
 msgid "Zoom out"
 msgstr "Uzaqlaşdır"
 
-#: src/editor-window.c:444
+#: src/editor-window.c:556
 msgid "Reset Zoom"
 msgstr "Miqyası sıfırla"
 
 #. translators: the first %s is replaced with the title, the second %s is replaced with the subtitle
-#: src/editor-window.c:690
+#: src/editor-window.c:851
 #, c-format
 msgid "%s (%s) - Text Editor"
 msgstr "%s (%s) - Mətn redaktoru"
 
-#: src/editor-window.c:1167
+#: src/editor-window.c:1476
 msgid "There are unsaved documents"
 msgstr "Yadda saxlanmamış sənədlər var"
 
-#: src/editor-window.ui:81
-msgid "Open a Document"
-msgstr "Sənəd aç"
-
-#: src/editor-window.ui:82
-msgid "Create a new document (Ctrl+N), or open an existing one (Ctrl+O)"
-msgstr "Yeni sənəd yarat (Ctrl+N) və ya mövcud sənədi aç (Ctrl+O)"
-
-#: src/editor-window.ui:93
-msgid "_New Empty File"
-msgstr "_Yeni boş fayl"
-
-#: src/editor-window.ui:166
-msgid "Recently Used Documents"
-msgstr "Ən son istifadə olunan sənədlər"
-
-#: src/editor-window.ui:191
-msgid "_Open"
-msgstr "_Aç"
-
-#: src/editor-window.ui:224
+#: src/editor-window.ui:125
 msgid "New Tab"
 msgstr "Yeni vərəqə"
 
-#: src/editor-window.ui:229 src/editor-window.ui:403
-msgid "Leave Fullscreen"
-msgstr "Tam ekrandan çıx"
-
-#: src/editor-window.ui:237
+#: src/editor-window.ui:130 src/editor-window.ui:352 src/editor-window.ui:438
 msgid "Main Menu"
 msgstr "Əsas menyu"
 
-#: src/editor-window.ui:244
+#: src/editor-window.ui:137
 msgid "Document Properties"
 msgstr "Sənəd özəllikləri"
 
-#: src/editor-window.ui:357
+#: src/editor-window.ui:187
+msgid "Open a Document"
+msgstr "Sənəd aç"
+
+#: src/editor-window.ui:188
+msgid "Create a new document (Ctrl+N), or open an existing one (Ctrl+O)"
+msgstr "Yeni sənəd yarat (Ctrl+N) və ya mövcud sənədi aç (Ctrl+O)"
+
+#: src/editor-window.ui:200
+msgid "_New Empty File"
+msgstr "_Yeni boş fayl"
+
+#: src/editor-window.ui:209 src/editor-window.ui:537
+msgid "Leave Fullscreen"
+msgstr "Tam ekrandan çıx"
+
+#: src/editor-window.ui:240
+msgid "_Open"
+msgstr "_Aç"
+
+#: src/editor-window.ui:242 src/editor-window.ui:410
+msgid "Recently Used Documents"
+msgstr "Ən son istifadə olunan sənədlər"
+
+#: src/editor-window.ui:423 src/editor-window.ui:426
+msgid "Overview Map"
+msgstr "İcmal xəritəsi"
+
+#: src/editor-window.ui:482
 msgid "_New Window"
 msgstr "_Yeni pəncərə"
 
-#: src/editor-window.ui:377
+#: src/editor-window.ui:490
+msgid "Show Open Tabs"
+msgstr "Açıq vərəqələri göstər"
+
+#: src/editor-window.ui:511
 msgid "_Discard Changes…"
-msgstr "Dəyişiklikləri _ləğv et..."
+msgstr "Dəyişiklikləri _ləğv et…"
 
-#: src/editor-window.ui:384
+#: src/editor-window.ui:518
 msgid "_Find/Replace…"
-msgstr "_Tap/Əvəz et..."
+msgstr "_Tap/Əvəz et…"
 
-#: src/editor-window.ui:390
+#: src/editor-window.ui:524
 msgid "_Print…"
 msgstr "_Çap et…"
 
-#: src/editor-window.ui:397
+#: src/editor-window.ui:531
 msgid "Fullscreen"
 msgstr "Tam ekran"
 
-#: src/editor-window.ui:411
+#: src/editor-window.ui:545
 msgid "P_references"
 msgstr "Tə_rcihlər"
 
-#: src/editor-window.ui:416
+#: src/editor-window.ui:550
 msgid "_Keyboard Shortcuts"
 msgstr "_Klaviatura qısayolları"
 
-#: src/editor-window.ui:420
+#: src/editor-window.ui:555
 msgid "A_bout Text Editor"
 msgstr "Mətn redaktoru _haqqında"
 
-#: src/editor-window.ui:428
+#: src/editor-window.ui:563
 msgid "Move _Left"
 msgstr "Sola _daşı"
 
-#: src/editor-window.ui:433
+#: src/editor-window.ui:568
 msgid "Move _Right"
 msgstr "Sağa _daşı"
 
-#: src/editor-window.ui:440
+#: src/editor-window.ui:575
 msgid "_Move to New Window"
 msgstr "Yeni pəncərəyə _daşı"
 
-#: src/editor-window.ui:447
+#: src/editor-window.ui:582
 msgid "Close _Other Tabs"
 msgstr "_Digər vərəqələri bağla"
 
@@ -1315,3 +1330,24 @@ msgstr "\"Yardım\"ı göstər"
 msgctxt "shortcut window"
 msgid "Toggle text wrapping"
 msgstr "Mətn bükməni aç/bağla"
+
+#~ msgid ""
+#~ "If enabled, an overview map of the file will be displayed to the side of "
+#~ "the editor."
+#~ msgstr ""
+#~ "Aktiv edildikdə faylın icmal xəritəsi redaktorun yanında göstəriləcək."
+
+#~ msgid "The file has been changed by another program."
+#~ msgstr "Fayl başqa proqram tərəfindən dəyişdirilib."
+
+#~ msgid "Unsaved changes to the document have been restored."
+#~ msgstr "Sənəddəki saxlanılmamış dəyişikliklər bərpa edildi."
+
+#~ msgid "Invalid Characters Detected"
+#~ msgstr "Etibarsız simvol aşkarlandı"
+
+#~ msgid ""
+#~ "There was an encoding conversion error so a fallback character was used."
+#~ msgstr ""
+#~ "Kodlaşdırma çevrilməsi xətası baş verdi, buna görə ehtiyat simvoldan "
+#~ "istifadə olundu."
