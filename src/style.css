@@ -65,6 +65,9 @@ window.org-gnome-TextEditor themeselector checkbutton.dark:checked {
 window.org-gnome-TextEditor themeselector checkbutton.follow {
   background-image: linear-gradient(to bottom right, #fff 49.99%, #202020 50.01%);
 }
+window.org-gnome-TextEditor themeselector checkbutton.follow:dir(rtl) {
+  background-image: linear-gradient(to bottom left, #fff 49.99%, #202020 50.01%);
+}
 window.org-gnome-TextEditor themeselector checkbutton.light {
   background-color: #fff;
 }
