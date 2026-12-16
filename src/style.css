@@ -81,6 +81,9 @@ window.org-gnome-TextEditor themeselector checkbutton radio {
   transform: translate(27px, 14px);
   padding: 2px;
 }
+window.org-gnome-TextEditor themeselector checkbutton radio:dir(rtl) {
+  transform: translate(-27px, 14px);
+}
 window.org-gnome-TextEditor checkbutton.theme-selector radio:checked {
   -gtk-icon-source: -gtk-icontheme("object-select-symbolic");
   background-color: @theme_selected_bg_color;
